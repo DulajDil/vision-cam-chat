@@ -1,5 +1,7 @@
 # Vision Cam Chat
 
+[![CI](https://github.com/DulajDil/vision-cam-chat/actions/workflows/ci.yml/badge.svg)](https://github.com/DulajDil/vision-cam-chat/actions/workflows/ci.yml)
+
 Take a photo with your webcam and chat with an AI about it. The AI describes what it sees, and you can ask follow-up questions like "what colour is the mug?" or "what does the sign say?".
 
 **Built with:** TypeScript · Node.js · Express · Amazon Bedrock (Claude) · OpenAI GPT-4o
